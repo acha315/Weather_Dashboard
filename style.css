@@ -1,0 +1,211 @@
+/* Reset & base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+/* Main container */
+#container {
+    background: #ffffff;
+    width: 95%;
+    max-width: 900px;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+#container h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#container p {
+    text-align: center;
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* Search section */
+#search {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#cityInput {
+    flex: 1;
+    max-width: 300px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+#cityInput:focus {
+    outline: none;
+    border-color: #6a8cff;
+}
+
+#search button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #6a8cff;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#search button:hover {
+    background: #5674e8;
+}
+
+/* Messages */
+.message {
+    text-align: center;
+    margin: 10px 0;
+    font-weight: 500;
+}
+
+#err-msg {
+    color: #e63946;
+}
+
+#loading {
+    color: #555;
+}
+
+/* Weather content */
+#weathercontent {
+    margin-top: 25px;
+}
+
+/* Current weather header */
+.current-weather-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.location {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.Date {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.temp-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.current-icon {
+    font-size: 3rem;
+}
+
+.temperature {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.Description {
+    text-transform: capitalize;
+    color: #555;
+}
+
+/* Weather details */
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.detail-item {
+    background: #f4f6fb;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+.detail-item .label {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.detail-item .value {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/* Forecast section */
+.forecast-section h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.daily-forecast {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 15px;
+}
+
+.daily-forecast .day {
+    background: #f4f6fb;
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+}
+
+.daily-forecast .day-name {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.daily-forecast .day-icon {
+    font-size: 1.8rem;
+    margin: 5px 0;
+}
+
+.daily-forecast .day-temp {
+    font-size: 0.9rem;
+    color: #444;
+}
+
+/* Responsive tweaks */
+@media (max-width: 500px) {
+    .temperature {
+        font-size: 2rem;
+    }
+
+    #search {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #cityInput {
+        max-width: 100%;
+    }
+}
